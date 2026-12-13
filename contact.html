@@ -1,0 +1,139 @@
+<header>
+  <h1>Wonderful Creations</h1>   <!-- Main title of your site, shows business name -->
+  <nav>                  <!-- Navigation menu starts here -->
+    <a href="index.html">Home</a> |    <!-- Link to Home page -->
+    <a href="about.html">About</a> |   <!-- Link to About page -->
+    <a href="contact.html">Contact</a><!-- Link to Contact page -->
+    <link rel="stylesheet" href="style.css">
+  </nav>
+</header>
+<main>
+  <h2>Contact Us</h2>
+  <p>Email: <a href="mailto:info@WonderfulCreations.com">info@WonderfulCreations.com</a></p>
+  <p>Phone: <a href="tel:+12155550123">+1 (215) 555-0123</a></p>
+  <p>Find us here: <a href="https://www.google.com/maps">Google Maps</a></p>
+</main>
+
+<img src="images/Pink Sunset.png" alt="On the beach during a pink sunset." width="400">
+<img src="images/Fox Dandelions.jpg" alt="A Red Fox playing with a Dandelion" width="400">
+
+<!-- Full contact/order form -->
+<form action="#" method="post">
+  <h2>Contact / Order Form</h2>
+
+  <!-- Name field -->
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" placeholder="Full Name" required>
+  <br><br>
+
+  <!-- Email field -->
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" placeholder="example@email.com" required>
+  <br><br>
+
+  <!-- Phone field -->
+  <label for="phone">Phone:</label>
+  <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits only" required>
+  <br><br>
+
+  <!-- Password field -->
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" placeholder="Create a password">
+  <br><br>
+
+  <!-- Radio buttons -->
+  <p>Choose your plan:</p>
+  <input type="radio" id="Physical Artwork" name="plan" value="Basic">
+  <label for="Physical Artwork">Physical Artwork</label>
+  <input type="radio" id="Beautiful Photography" name="plan" value="Pro">
+  <label for="Beautiful Photography">Beautiful Photography</label>
+  <input type="radio" id="Digital Designs and Creative Solutions" name="plan" value="Enterprise">
+  <label for="Digital Designs and Creative Solutions">Digital Designs and Creative Solutions</label>
+  <br><br>
+
+  <!-- Checkboxes -->
+  <p>Select extras:</p>
+  <input type="checkbox" id="Default shipping" name="extras" value="Default shipping">
+  <label for="Default shipping">Default shipping</label>
+  <input type="checkbox" id="Premium shipping" name="extras" value="Premium shipping">
+  <label for="Premium shipping">Premium shipping</label>
+  <br><br>
+
+  <!-- Dropdown -->
+  <label for="country">Country:</label>
+  <select id="country" name="country">
+    <option value="us">United States</option>
+    <option value="uk">United Kingdom</option>
+    <option value="ca">Canada</option>
+    <option value="other">Other</option>
+  </select>
+  <br><br>
+
+  <!-- Submit -->
+  <button type="submit">Submit</button>
+</form>
+
+<script>
+  // Access the first form on the page
+  const form = document.querySelector("form");
+
+  // Add a listener that runs when the form is submitted
+  form.addEventListener("submit", function(event) {
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+
+    // Check that email includes @ and .
+    if (!email.includes("@") || !email.includes(".")) {
+      alert("Please enter a valid email address (must contain '@' and a domain).");
+      event.preventDefault(); // Stop form submission
+      return;
+    }
+
+    // Check that phone has exactly 10 digits and is numeric
+    if (phone.length !== 10 || isNaN(phone)) {
+      alert("Phone number must be exactly 10 digits and contain only numbers.");
+      event.preventDefault();
+      return;
+    }
+    // Check that a password is provided
+    const password = document.getElementById("password").value.trim();
+    if (password.length < 6) {
+      alert("Password must be at least 6 characters long.");
+      event.preventDefault();
+      return;
+    }
+
+    // Check that a radio button is selected
+    const radioButtons = document.querySelectorAll("input[type='radio']:checked");
+    if (radioButtons.length === 0) {
+      alert("Please select a plan.");
+      event.preventDefault();
+      return;
+    }
+
+    // Check that checkboxes are selected
+    const checkboxes = document.querySelectorAll("input[type='checkbox']:checked");
+    if (checkboxes.length === 0) {
+      alert("Please select at least one extra option.");
+      event.preventDefault();
+      return;
+    }
+
+    // Optional success message
+    // alert("Form submitted successfully!");
+  });
+</script>
+
+<!-- The iframe displays your Google Group inside the page -->
+<div class="discussion-section">
+  <h2>Community Discussion</h2>
+  <p>
+    <a href="https://groups.google.com/g/wonderfulcreations" target="_blank" rel="noopener noreferrer">
+      Visit the Wonderful Creations Google Group
+    </a>
+  </p>
+</div>
+
+<footer>
+  <p>&copy; 2026 Wonderful Creations</p>
+</footer>

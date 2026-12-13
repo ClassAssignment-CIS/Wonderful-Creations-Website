@@ -1,0 +1,165 @@
+<header>
+  <h1>Wonderful Creations</h1>   <!-- Main title of your site, shows business name -->
+  <nav>                  <!-- Navigation menu starts here -->
+    <a href="index.html">Home</a> |    <!-- Link to Home page -->
+    <a href="about.html">About</a> |   <!-- Link to About page -->
+    <a href="contact.html">Contact</a><!-- Link to Contact page -->
+    <link rel="stylesheet" href="style.css">
+  </nav>
+</header>
+<main>
+  <h2>About Us</h2>
+  <p>Wonderful Creations is a creative business that provides unique and beautiful products for our customers. We use creativity 
+    and different forms of art to create products that our customers can enjoy. Our products can be made for many different purposes, 
+    including gifts, personal projects, and decorations. We hope to bring the ideas and creativity of our customers to life through our products,
+     and are always looking for new ways to create unique products that our customers will cherish. We are also open to working with
+      customers on custom ideas to help create something that is personal to them. Our goal is to provide quality creative work while giving
+       our customers a large variety of different options to choose from.</p>
+
+  <h3>What We Offer</h3>
+  <ul>
+    <li>Physical Artwork</li>
+    <li>Beautiful Photography</li>
+    <li>Digital Designs and Creative Solutions</li>
+  </ul>
+
+  <main>
+  <h2>Wonderful Creations Tour</h2>
+  <audio controls>
+    <source src="media/Wonderful Creations tour.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</main>
+</main>
+
+<img src="images/Pink Sunset.png" alt="On the beach during a pink sunset." width="400">
+<img src="images/Fox Dandelions.jpg" alt="A Red Fox playing with a Dandelion" width="400">
+
+<!-- Start of the table -->
+<table border="1"> <!-- border="1" quickly shows table borders (not best practice for pro sites, but good for learning) -->
+  
+  <!-- Table header row -->
+  <thead>
+    <tr> <!-- Table row -->
+      <th>Days</th> <!-- Table header cell -->
+      <th>Hours available</th>
+      <th>Bundles</th>
+      <th>Discounts</th>
+    </tr>
+  </thead>
+
+  <!-- Table body rows -->
+  <tbody>
+    <tr>
+      <td>Monday</td> <!-- Table data cell -->
+      <td>9:00 AM - 6 PM </td>
+      <td>Beautiful Photography and Creative Solutions</td>
+      <td>$10 off total</td>
+    </tr>
+    <tr>
+      <td>Tuesday</td>
+      <td>9:00 AM - 6 PM</td>
+      <td>Physical Artwork and Beautiful Photography</td>
+      <td>$10 off total</td>
+    </tr>
+    <tr>
+      <td>Wednesday</td>
+      <td>9:00 AM - 6 PM</td>
+      <td>Digital Designs and Beautiful Photography</td>
+      <td>$10 off total</td>
+    </tr>
+    <tr>
+      <td>Thursday</td>
+      <td>9:00 AM - 6 PM</td>
+      <td>Creative Solutions and Physical Artwork</td>
+      <td>$10 off total</td>
+    </tr>
+    <tr>
+      <td>Friday</td>
+      <td>9:00 AM - 6 PM</td>
+      <td>Digital Designs and Creative Solutions</td>
+      <td>$10 off total</td>
+    </tr>
+  </tbody>
+
+</table>
+
+<!-- ===== Google Sheets Embedded Table ===== -->
+<h2>Our Services, Prices, Appointments & Availability</h2>
+
+<iframe  
+  src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSu5J7601HDeWvOzdNGhidzgPNvmtL6ziqxyui7ALQY3j2S3KV_iWE_uttOEyf_vWw7rcGGLjSevPsG/pubhtml?gid=0&single=true"
+  width="100%"
+  height="500"
+  style="border:0; border-radius:8px;"
+  title="Services List">
+</iframe>
+
+<h2>Service Spotlight: Schedule</h2>
+
+<iframe  
+  src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSu5J7601HDeWvOzdNGhidzgPNvmtL6ziqxyui7ALQY3j2S3KV_iWE_uttOEyf_vWw7rcGGLjSevPsG/pubhtml?gid=504689007&single=true"
+  width="100%"
+  height="350"
+  style="border:0; border-radius:8px;"
+  title="Schedule">
+</iframe>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Business Layout — Grid Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .grid-container {
+      display: grid;                                  /* Enable CSS Grid */
+      grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";                              /* Define layout zones */
+      grid-template-columns: 25% 75%;                 /* 2 columns layout */
+      grid-template-rows: auto 1fr auto;              /* Header, content, footer */
+      height: 100vh;
+    }
+
+    header   { grid-area: header; background:#2b3a67; color:white; padding:15px; }
+    aside    { grid-area: sidebar; background:#f0f0f0; padding:20px; }
+    main     { grid-area: main; background:#ffffff; padding:20px; }
+    footer   { grid-area: footer; background:#2b3a67; color:white; text-align:center; padding:10px; }
+  </style>
+</head>
+
+<body>
+  <div class="grid-container">
+    <header><h1>Wonderful Creations</h1></header>
+    <aside>
+      <h2>Sidebar Menu</h2>
+      <ul>
+        <li>Home</li>
+        <li>Services</li>
+        <li>Contact</li>
+      </ul>
+    </aside>
+    <main>
+      <h2>Welcome</h2>
+      <p>Let me introduce you to Wonderful Creations! Here you can explore our services and learn more about our
+         business. We are dedicated to providing high-quality creative solutions and beautiful photography. As a
+        business that doesn't have a set location, we are able to serve clients from all over the world.</p>
+    </main>
+  </div>
+  <iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/fSbSGax3NcI?si=55TbRFMphgmkZe7O"
+  title="YouTube video player"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+  <footer> <p>&copy; 2026 Wonderful Creations</p> </footer>
+</body>
+</html>
